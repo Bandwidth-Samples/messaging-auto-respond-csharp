@@ -29,9 +29,9 @@ configuration.OAuthClientSecret = BW_CLIENT_SECRET;
 
 var statusMessages = new Dictionary<StatusCallbackTypeEnum, string>
 {
-    [StatusCallbackTypeEnum.Sending] = "message-sending type is only for MMS.",
-    [StatusCallbackTypeEnum.Delivered] = "Your message has been handed off to the Bandwidth's MMSC network, but has not been confirmed at the downstream carrier.",
-    [StatusCallbackTypeEnum.Failed] = "For MMS and Group Messages, you will only receive this callback if you have enabled delivery receipts on MMS."
+    [StatusCallbackTypeEnum.MessageSending] = "message-sending type is only for MMS.",
+    [StatusCallbackTypeEnum.MessageDelivered] = "Your message has been handed off to the Bandwidth's MMSC network, but has not been confirmed at the downstream carrier.",
+    [StatusCallbackTypeEnum.MessageFailed] = "For MMS and Group Messages, you will only receive this callback if you have enabled delivery receipts on MMS."
 };
 
 var replies = new Dictionary<string, string>

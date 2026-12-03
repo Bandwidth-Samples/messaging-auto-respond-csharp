@@ -7,7 +7,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Bandwidth.Sdk" Version="17.3.2" />
+    <PackageReference Include="Bandwidth.Sdk" Version="18.1.1" />
   </ItemGroup>
 
 </Project>
